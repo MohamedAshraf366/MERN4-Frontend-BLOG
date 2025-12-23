@@ -15,6 +15,7 @@ import AdminRoute from './auth/RouteProtect';
 import ModifyPostData from './pages/ModifyPostData';
 import AddPost from './pages/AddPost';
 import MyPosts from './pages/MyPosts';
+import FixedSpecificPost from './pages/FixedSpecificPost';
 
 function App() {
 
@@ -27,6 +28,7 @@ function App() {
           <Routes >
             <Route path='/' element={<Home />} />
             <Route path='/post/:id' element={<SpecificPost />} />
+            <Route path='/fixedPost/:id' element={<FixedSpecificPost />} />
             <Route path='/search' element={<SearchResult />} />
             <Route path='/register' element={<Register />} />
             <Route path='/signin' element={<SignIn />} />

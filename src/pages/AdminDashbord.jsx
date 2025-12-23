@@ -39,7 +39,7 @@ function AdminDashbord() {
     }
   return (
     <section className='bg-gray-100 mt-10'>
-        <div className='w-1/2 mx-auto pt-10 pb-10'>
+        <div className='w-5/6 md:w-1/2 mx-auto pt-10'>
         {post.length > 0 ? (<>
             {post.map((po)=>(
                 <div key={po._id} to={`/post/${po._id}`} className='flex flex-col gap-4 md:flex-row mt-3 mb-3 justify-between items-center shadow-sm hover:shadow-lg transition border-2 p-4 rounded-xl'>

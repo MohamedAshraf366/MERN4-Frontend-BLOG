@@ -33,7 +33,7 @@ function SpecificPost() {
     <section className='w-3/4 mx-auto'>
         <div className=''>
             <p className='text-4xl font border-b-2 w-1/8 pb-2 border-blue-700'>{post?.title}</p>
-            <p className='mt-1'>Written by: <span className='font-extrabold'>{post.createdBy.name}</span></p>
+            <p className='mt-1'>Written by: <span className='font-extrabold'>{post.createdBy?.name}</span></p>
             <p className='mt-4 break-words leading-relaxed'>{post?.body}</p>
         </div>
     </section>

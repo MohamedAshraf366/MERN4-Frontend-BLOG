@@ -24,7 +24,7 @@ function Header() {
   }
   return (
     <div>
-      <nav className="bg-white border-gold-200 dark:bg-gray-900">
+      <nav className="bg-white border-gold-200 dark:bg-gray-900 px-0 md:px-14">
         <div className="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
           <a href="/" className="flex items-center space-x-3 rtl:space-x-reverse">
           Mohamed Ashraf Blog
@@ -91,14 +91,14 @@ function Header() {
                   <Link onClick={handleLogout} to="/" className="py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-400 md:p-0">Logout</Link>
                 </li>
               </>)}
-              <form onSubmit={handleSearch} method='POST' action={'/search'} className="flex items-center border pl-4 gap-2 border-gray-500/30 h-[46px] rounded-full overflow-hidden max-w-md w-full">
+              {/* <form onSubmit={handleSearch} method='POST' action={'/search'} className="flex items-center border pl-4 gap-2 border-gray-500/30 h-[46px] rounded-full overflow-hidden max-w-md w-full">
                   <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 30 30" fill="#6B7280">
                       <path d="M13 3C7.489 3 3 7.489 3 13s4.489 10 10 10a9.95 9.95 0 0 0 6.322-2.264l5.971 5.971a1 1 0 1 0 1.414-1.414l-5.97-5.97A9.95 9.95 0 0 0 23 13c0-5.511-4.489-10-10-10m0 2c4.43 0 8 3.57 8 8s-3.57 8-8 8-8-3.57-8-8 3.57-8 8-8"/>
                   </svg>
                   <input value={searchTerm} name='searchTerm' type="text" placeholder="Search"
                   onChange={(e)=>setsearchTerm(e.target.value)}
                   className="w-full h-full outline-none text-gray-500 bg-transparent placeholder-gray-500 text-sm" />
-              </form>
+              </form> */}
            {/* Display search results */}
               {result.length > 0 && (
                 <ul className="absolute bg-white shadow-md mt-1 max-h-60 overflow-auto rounded w-full z-50">

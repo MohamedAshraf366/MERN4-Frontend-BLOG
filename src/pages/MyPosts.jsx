@@ -53,16 +53,18 @@ function MyPosts() {
     <section className=' bg-gray-100'>
         <div className='mx-auto w-1/2 pt-4 pb-4'>
             {post.length > 0 ? (<>
-                {post.map((po)=>(
-                    <div key={po._id}  className='grid grid-cols-1 md:grid-cols-12  gap-4 mt-3 mb-3 shadow-sm hover:shadow-lg transition border-2 p-4 rounded-xl'>
-                        <p className='col-span-6 break-words leading-relaxed'>{po.title}</p>
-                        <div className='col-span-6 flex flex-row items-center'>
-                            <button onClick={()=>handleEditPost(po._id)} className='p-2 rounded-xl cursor-pointer text-white me-4 bg-amber-400'>Edit</button>
-                            <button onClick={()=>handleDeletepost(po._id)} className='p-2 rounded-xl cursor-pointer text-white me-4 bg-red-500'>Delete</button>
-                            <button onClick={() => navigate(`/post/${po._id}`)} className='p-2 rounded-xl cursor-pointer text-white me-4 bg-blue-500'>More Details</button>
+                <>
+                    {post.map((po)=>(
+                        <div key={po._id}  className='grid grid-cols-1 md:grid-cols-12  gap-4 mt-3 mb-3 shadow-sm hover:shadow-lg transition border-2 p-4 rounded-xl'>
+                            <p className='col-span-6 break-words leading-relaxed'>{po.title}</p>
+                            <div className='col-span-6 flex flex-row items-center'>
+                                <button onClick={()=>handleEditPost(po._id)} className='p-2 rounded-xl cursor-pointer text-white me-4 bg-amber-400'>Edit</button>
+                                <button onClick={()=>handleDeletepost(po._id)} className='p-2 rounded-xl cursor-pointer text-white me-4 bg-red-500'>Delete</button>
+                                <button onClick={() => navigate(`/post/${po._id}`)} className='p-2 rounded-xl cursor-pointer text-white me-4 bg-blue-500'>More Details</button>
+                            </div>
                         </div>
-                    </div>
-                ))}
+                    ))}
+                </>
             </>):(<>
                 <p className='text-center font-extrabold text-8xl'>No Post</p>
             </>)}
